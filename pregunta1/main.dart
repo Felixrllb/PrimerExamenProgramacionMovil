@@ -55,11 +55,11 @@ void main() {
   Figura f = Figura("triangulo", "Azul", 3);
   f.describir();
   f.mostrarInfo();
-  print("Tiene muchos lados?: " + f.tieneMuchosLados().toString());
+  print("Tiene mas de 4 lados?: " + f.tieneMuchosLados().toString());
 
   print("");
   print("---* CIRCULO *---");
-  Circulo c = Circulo("mi circulo", "Rojo");
+  Circulo c = Circulo("El circulo", "Rojo");
   c.describir();
   c.calcularArea(5.0); 
 }
