@@ -7,9 +7,9 @@ sobreescribe describir() y agrega calcularArea(double radio). */
 // EXAMEN PROGRAMACION MOVIL - PREGUNTA 1
 
 class Figura {
-  String nombre;
-  String color;
-  int numLados;
+  late String nombre; //uso de late porque las variables estan vacias al inicio
+  late String color;
+  late int numLados;
 
   Figura(String n, String c, int nl) {
     nombre = n;
@@ -55,7 +55,7 @@ void main() {
   Figura f = Figura("triangulo", "Azul", 3);
   f.describir();
   f.mostrarInfo();
-  print("muchos lados?: " + f.tieneMuchosLados().toString());
+  print("Tiene muchos lados?: " + f.tieneMuchosLados().toString());
 
   print("");
   print("---* CIRCULO *---");
